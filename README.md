@@ -1,16 +1,16 @@
-# Hi, I'm Trisha 
+Hi, I'm Trisha 
 
-🎓 **M.Tech in Artificial Intelligence & Data Science **  
-**ML engineer with applied cybersecurity experience** — combining AI, threat detection, and security operations  
-**Thesis:** Object detection and explainability in thermal images (YOLO, SAM and RISE on FLIR dataset)
+🎓 M.Tech in Artificial Intelligence & Data Science   
+ML engineer with applied cybersecurity experience — combining AI, threat detection, and security operations  
+Thesis:Object detection and explainability in thermal images (YOLO, SAM and RISE on FLIR dataset)
 
-- Established **RISE** as a superior explainability method for non-visible spectrum analysis vs Grad-CAM  
-- Benchmarked **YOLO v11** variants on mAP and interpretability metrics  
-- Integrated **OpenAI GPT API** for AI-assisted annotation and analysis of explainability outputs  
+- Established RISE as a superior explainability method for non-visible spectrum analysis vs Grad-CAM  
+- Benchmarked YOLO v11 variants on mAP and interpretability metrics  
+- Integrated OpenAI GPT API for AI-assisted annotation and analysis of explainability outputs  
 
 ---
 
-## Current focus
+Current focus
 
 - Building an **explainable object detection pipeline for thermal imagery** in security-critical contexts  
 - Implementing **ML-based phishing email detection** with optimized precision–recall (Random Forest, SVM, Naive Bayes)  
